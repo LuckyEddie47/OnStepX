@@ -182,6 +182,11 @@
 #define WEATHER                       OFF
 #endif
 
+// OnStepX weather sensor readings may be retained for up to 30 minutes.
+#ifndef WEATHER_SENSOR_TIMEOUT
+#define WEATHER_SENSOR_TIMEOUT        1800                        // seconds; shared library default remains 120
+#endif
+
 // step signal
 #ifndef STEP_WAVE_FORM
 #define STEP_WAVE_FORM                PULSE
@@ -2309,7 +2314,7 @@
 #endif
 
 // flag to indicate if any motor is present
-#if defined(SERVO_MOTOR_PRESENT) || defined(STEP_DIR_MOTOR_PRESENT) || defined(ODRIVE_MOTOR_PRESENT) || defined(KTECH_MOTOR_PRESENT)
+#if defined(SERVO_MOTOR_PRESENT) || defined(STEP_DIR_MOTOR_PRESENT) || defined(ODRIVE_MOTOR_PRESENT) || defined(KTECH_MOTOR_PRESENT) || defined(MKS42D_MOTOR_PRESENT)
   #define MOTOR_PRESENT
 #endif
 
