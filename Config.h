@@ -40,7 +40,7 @@
 #define STA_SSID             "********"
 #define STA_PASSWORD         "********"
 #define STA_DHCP_ENABLED             true
-#define STA_IP_ADDR       {192,168,7,213}
+#define STA_IP_ADDR       {192,168,7,214}
 #define STA_GW_ADDR         {192,168,7,1}
 #define STA_SN_MASK       {255,255,255,0}
 #define STA_HOST_NAME           HOST_NAME
