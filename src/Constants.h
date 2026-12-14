@@ -41,6 +41,7 @@
 #define MANTICORE                   23     // JTW Astronomy MANTICORE telescope mount controller Rev 1.0
 
 #define SAL_XB1                     24     // SAL-XB1 telescope mount controller
+#define OPB_ESP32                   25     // Open Power Box on ESP32
 
 #define BTT_SKR3_EZ                 26     // BIGTREETECH SKR 3 EZ v1.0, STM32H743VI/H723VG
 
