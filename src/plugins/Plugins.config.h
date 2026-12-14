@@ -24,9 +24,9 @@
 #include "website/Website.h"              //         Specify the header file to include the class.
 #define PLUGIN2_COMMAND_PROCESSING    OFF //    OFF, Set to ON for plugins that allow command processing
 
-#define PLUGIN3                       OFF //    OFF, Specify the class instance (same as plugin directory name) to enable.    Option
-//#include "plugin3/Name.h"               //         Specify the header file to include the class.
-#define PLUGIN3_COMMAND_PROCESSING    OFF //    OFF, Set to ON for plugins that allow command processing
+#define PLUGIN3                      mqtt //    OFF, Specify the class instance (same as plugin directory name) to enable.    Option
+#include "mqtt/Mqtt.h"               //         Specify the header file to include the class.
+#define PLUGIN3_COMMAND_PROCESSING     ON //    OFF, Set to ON for plugins that allow command processing
 
 #define PLUGIN4                       OFF //    OFF, Specify the class instance (same as plugin directory name) to enable.    Option
 //#include "plugin4/Name.h"               //         Specify the header file to include the class.
